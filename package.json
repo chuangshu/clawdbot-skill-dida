@@ -1,0 +1,19 @@
+{
+  "name": "dida-cli",
+  "version": "0.1.0",
+  "description": "CLI for Dida365 (滴答清单) task and project management",
+  "type": "module",
+  "scripts": {
+    "dida": "bun run scripts/ticktick.ts"
+  },
+  "bin": {
+    "dida": "./scripts/ticktick.ts"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0"
+  }
+}
